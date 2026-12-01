@@ -61,7 +61,7 @@ const PROJECTS = [
     kicker: 'macOS · Point d’accès Wi-Fi',
     title: 'Netgear A6210 : le Mac devient point d’accès Wi\u2011Fi',
     text: 'La clé USB Netgear A6210 (MediaTek MT7612U) partage la connexion du Mac en Wi-Fi, avec WPA2, DHCP et NAT. Tout tourne en espace utilisateur : aucune extension noyau, le SIP reste activé. Une app de barre des menus règle le nom, le mot de passe et le partage, jusqu’à 127 appareils.',
-    note: 'Encore expérimental : le 2,4 GHz est testé, le 5 GHz est écrit mais pas encore validé sur matériel.',
+    note: 'Encore expérimental : le 2,4 GHz est testé, le 5 GHz pas encore validé. Le paquet n’est pas signé : clic droit → Ouvrir au premier lancement.',
     tags: ['macOS Apple silicon', 'MediaTek MT7612U', 'Sans kext', 'GPL-3.0'],
     meta: 'C · GPL-3.0 · 127 clients',
     logo: 'projects/netgear-a6210.png',
