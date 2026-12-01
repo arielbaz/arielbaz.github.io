@@ -52,6 +52,56 @@ const CATEGORIES = [
   { name: 'Religion', slug: 'religion', art: 'art-religion', blurb: 'Étude, prière, halakha : des outils pour accompagner la pratique au quotidien.' },
 ];
 
+/* Projets open source — le premier est mis en avant sur l’accueil. */
+const PROJECTS = [
+  {
+    art: 'netgear',
+    featured: true,
+    badge: 'Nouveau',
+    kicker: 'macOS · Point d’accès Wi-Fi',
+    title: 'Netgear A6210 : le Mac devient point d’accès Wi\u2011Fi',
+    text: 'La clé USB Netgear A6210 (MediaTek MT7612U) partage la connexion du Mac en Wi-Fi, avec WPA2, DHCP et NAT. Tout tourne en espace utilisateur : aucune extension noyau, le SIP reste activé. Une app de barre des menus règle le nom, le mot de passe et le partage, jusqu’à 127 appareils.',
+    note: 'Encore expérimental : le 2,4 GHz est testé, le 5 GHz est écrit mais pas encore validé sur matériel.',
+    tags: ['macOS Apple silicon', 'MediaTek MT7612U', 'Sans kext', 'GPL-3.0'],
+    meta: 'C · GPL-3.0 · 127 clients',
+    logo: 'projects/netgear-a6210.png',
+    href: 'https://github.com/arielbaz/netgear-a6210-macos-ap',
+    links: [
+      { label: 'Code source', href: 'https://github.com/arielbaz/netgear-a6210-macos-ap' },
+      { label: 'Télécharger le .pkg', href: 'https://github.com/arielbaz/netgear-a6210-macos-ap/releases' },
+    ],
+  },
+  {
+    art: 'plume',
+    kicker: 'macOS · Windows · Android',
+    title: 'Plume : tes cours transcrits en local',
+    text: 'Un shiur d’une heure, un MP3 de téléphone : Plume en sort un texte propre et un Word mis en page. Whisper tourne sur la machine, l’hébreu et l’araméen passent en RTL, et les corrections sont mémorisées d’une transcription à l’autre. 100 % hors ligne.',
+    tags: ['Rust', 'Tauri', 'Whisper', 'MIT'],
+    meta: 'Rust · MIT · 8 980 mots de lexique',
+    logo: 'projects/plume.png',
+    href: 'https://github.com/arielbaz/plume',
+    links: [
+      { label: 'Code source', href: 'https://github.com/arielbaz/plume' },
+      { label: 'Télécharger', href: 'https://github.com/arielbaz/plume/releases' },
+    ],
+  },
+  {
+    art: 'aribaz',
+    kicker: 'Ce site',
+    title: 'ARIBAZ : un site statique qui ne dépend de rien',
+    text: 'Le site que tu lis tient dans un générateur Node sans une seule dépendance : articles en Markdown, pages, RSS, sitemap et images de partage régénérés à chaque commit. Zéro cookie, zéro traqueur, zéro base de données.',
+    tags: ['Node.js', 'Markdown', 'RSS', 'GitHub Pages'],
+    meta: 'Node.js · statique · GitHub Pages',
+    logo: 'logo.png',
+    wideLogo: true,
+    href: 'https://github.com/arielbaz/arielbaz.github.io',
+    links: [
+      { label: 'Code source', href: 'https://github.com/arielbaz/arielbaz.github.io' },
+      { label: 'Voir le site', href: '/', internal: true },
+    ],
+  },
+];
+
 /* -------------------------------------------------------------------------- */
 /* Icônes SVG                                                                 */
 /* -------------------------------------------------------------------------- */
@@ -478,6 +528,7 @@ ${extra}
 function nav(active, paths = { fr: '/', en: '/en/', he: '/he/' }) {
   const links = [
     ['/', 'Actus', 'home'],
+    ['/#projets', 'Projets', 'projets'],
     ['/services.html', 'Services', 'services'],
     ['/contact.html', 'Contact', 'contact'],
     ['/apropos.html', 'À propos', 'apropos'],
@@ -519,6 +570,7 @@ function footer() {
         <div class="footer-col">
           <h4>Explorer</h4>
           <a href="/">Toutes les actus</a>
+          <a href="/#projets">Projets</a>
           <a href="/invitation.html">Invitation</a>
           <a href="/services.html">Services</a>
           <a href="/services/filtres/">Aribaz Filter</a>
@@ -579,6 +631,46 @@ function ctaBand() {
     </div>
   </div>
 </div></section>`;
+}
+
+function projectCard(p) {
+  const dims = p.wideLogo ? 'width="317" height="98"' : 'width="256" height="256"';
+  const links = p.links
+    .map((l) => `<a href="${l.href}"${l.internal ? '' : ' target="_blank" rel="noopener"'}>${l.label} ${icon('arrow-up-right')}</a>`)
+    .join('');
+  const badge = p.badge ? `    <span class="proj-badge">${p.badge}</span>\n` : '';
+  const note = p.note
+    ? `    <p class="proj-note"><span class="proj-note-label">À savoir</span><span>${p.note}</span></p>\n`
+    : '';
+  return `<article class="proj${p.featured ? ' proj-featured' : ''} reveal">
+  <div class="proj-art proj-art-${p.art}">
+${badge}    <span class="proj-tile${p.wideLogo ? ' wide' : ''}"><img src="/assets/img/${p.logo}" ${dims} alt="" loading="lazy"></span>
+  </div>
+  <div class="proj-body">
+    <span class="proj-kicker">${p.kicker}</span>
+    <h3><a href="${p.href}" target="_blank" rel="noopener">${p.title}</a></h3>
+    <p>${p.text}</p>
+${note}    <ul class="proj-tags">${p.tags.map((t) => `<li>${t}</li>`).join('')}</ul>
+    <div class="proj-foot">
+      <span class="proj-meta">${p.meta}</span>
+      <span class="proj-actions">${links}</span>
+    </div>
+  </div>
+</article>`;
+}
+
+function projectsSection() {
+  return `<section class="section" id="projets">
+    <div class="wrap">
+      <div class="section-head">
+        <div><h2>Ce que je <span class="accent">construis</span></h2><p>Des outils libres, nés d\u2019un problème réel. Le code est sur GitHub ; ici, je raconte ce qu\u2019il fait.</p></div>
+        <a class="link-arrow" href="${SITE.github}" target="_blank" rel="noopener">Tout sur GitHub ${icon('arrow-up-right')}</a>
+      </div>
+      <div class="proj-grid">
+        ${PROJECTS.map(projectCard).join('\n        ')}
+      </div>
+    </div>
+  </section>`;
 }
 
 /* -------------------------------------------------------------------------- */
@@ -756,6 +848,8 @@ function homePage() {
       </div>
     </div>
   </section>
+
+  ${projectsSection()}
 
   <section class="section" style="padding-top:0">
     <div class="wrap">

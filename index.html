@@ -26,7 +26,7 @@
 <link rel="icon" href="/assets/img/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="ARIBAZ — Flux RSS" href="/feed.xml">
-<link rel="stylesheet" href="/assets/css/style.css?v=3051dcf4bd">
+<link rel="stylesheet" href="/assets/css/style.css?v=840295d549">
 <script>(function(){try{var t=localStorage.getItem('aribaz-theme');var d=(t==='dark')?'dark':'light';document.documentElement.setAttribute('data-theme',d);document.documentElement.style.colorScheme=d;}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://aribaz.com/#site","url":"https://aribaz.com/","name":"ARIBAZ","description":"Des astuces concrètes pour un numérique plus simple, plus sûr et plus propre : outils gratuits, vie privée, filtrage familial et productivité.","inLanguage":"fr","publisher":{"@id":"https://aribaz.com/#business"}},{"@type":"LocalBusiness","@id":"https://aribaz.com/#business","name":"ARIBAZ","url":"https://aribaz.com/","logo":"https://aribaz.com/assets/img/logo.png","image":"https://aribaz.com/assets/img/og.png","description":"Réparation électronique et micro-soudure, sites web, cartes de mariage numériques, DevOps et filtrage internet. Jérusalem et à distance.","telephone":"+972 55 773 1349","email":"arielelbaz20@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Jérusalem","addressCountry":"IL"},"areaServed":[{"@type":"City","name":"Jérusalem"}],"knowsAbout":["Réparation électronique","Micro-soudure","Création de sites web","DevOps","Filtrage internet","Sonorisation","Publicité en ligne","Vidéosurveillance","Infrastructure réseau"],"sameAs":["https://whatsapp.com/channel/0029VavhmewLtOjKNl2a3f1S","https://github.com/arielbaz","https://www.linkedin.com/in/arielbaz20/"]}]}</script>
 <link rel="alternate" hreflang="fr" href="https://aribaz.com/">
@@ -47,6 +47,7 @@
     </a>
     <nav class="nav-links" id="menu" aria-label="Navigation principale">
       <a href="/" aria-current="page">Actus</a>
+      <a href="/#projets">Projets</a>
       <a href="/services.html">Services</a>
       <a href="/contact.html">Contact</a>
       <a href="/apropos.html">À propos</a>
@@ -377,6 +378,64 @@
     </div>
   </section>
 
+  <section class="section" id="projets">
+    <div class="wrap">
+      <div class="section-head">
+        <div><h2>Ce que je <span class="accent">construis</span></h2><p>Des outils libres, nés d’un problème réel. Le code est sur GitHub ; ici, je raconte ce qu’il fait.</p></div>
+        <a class="link-arrow" href="https://github.com/arielbaz" target="_blank" rel="noopener">Tout sur GitHub <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+      <div class="proj-grid">
+        <article class="proj proj-featured reveal">
+  <div class="proj-art proj-art-netgear">
+    <span class="proj-badge">Nouveau</span>
+    <span class="proj-tile"><img src="/assets/img/projects/netgear-a6210.png" width="256" height="256" alt="" loading="lazy"></span>
+  </div>
+  <div class="proj-body">
+    <span class="proj-kicker">macOS · Point d’accès Wi-Fi</span>
+    <h3><a href="https://github.com/arielbaz/netgear-a6210-macos-ap" target="_blank" rel="noopener">Netgear A6210 : le Mac devient point d’accès Wi‑Fi</a></h3>
+    <p>La clé USB Netgear A6210 (MediaTek MT7612U) partage la connexion du Mac en Wi-Fi, avec WPA2, DHCP et NAT. Tout tourne en espace utilisateur : aucune extension noyau, le SIP reste activé. Une app de barre des menus règle le nom, le mot de passe et le partage, jusqu’à 127 appareils.</p>
+    <p class="proj-note"><span class="proj-note-label">À savoir</span><span>Encore expérimental : le 2,4 GHz est testé, le 5 GHz est écrit mais pas encore validé sur matériel.</span></p>
+    <ul class="proj-tags"><li>macOS Apple silicon</li><li>MediaTek MT7612U</li><li>Sans kext</li><li>GPL-3.0</li></ul>
+    <div class="proj-foot">
+      <span class="proj-meta">C · GPL-3.0 · 127 clients</span>
+      <span class="proj-actions"><a href="https://github.com/arielbaz/netgear-a6210-macos-ap" target="_blank" rel="noopener">Code source <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="https://github.com/arielbaz/netgear-a6210-macos-ap/releases" target="_blank" rel="noopener">Télécharger le .pkg <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></span>
+    </div>
+  </div>
+</article>
+        <article class="proj reveal">
+  <div class="proj-art proj-art-plume">
+    <span class="proj-tile"><img src="/assets/img/projects/plume.png" width="256" height="256" alt="" loading="lazy"></span>
+  </div>
+  <div class="proj-body">
+    <span class="proj-kicker">macOS · Windows · Android</span>
+    <h3><a href="https://github.com/arielbaz/plume" target="_blank" rel="noopener">Plume : tes cours transcrits en local</a></h3>
+    <p>Un shiur d’une heure, un MP3 de téléphone : Plume en sort un texte propre et un Word mis en page. Whisper tourne sur la machine, l’hébreu et l’araméen passent en RTL, et les corrections sont mémorisées d’une transcription à l’autre. 100 % hors ligne.</p>
+    <ul class="proj-tags"><li>Rust</li><li>Tauri</li><li>Whisper</li><li>MIT</li></ul>
+    <div class="proj-foot">
+      <span class="proj-meta">Rust · MIT · 8 980 mots de lexique</span>
+      <span class="proj-actions"><a href="https://github.com/arielbaz/plume" target="_blank" rel="noopener">Code source <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="https://github.com/arielbaz/plume/releases" target="_blank" rel="noopener">Télécharger <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></span>
+    </div>
+  </div>
+</article>
+        <article class="proj reveal">
+  <div class="proj-art proj-art-aribaz">
+    <span class="proj-tile wide"><img src="/assets/img/logo.png" width="317" height="98" alt="" loading="lazy"></span>
+  </div>
+  <div class="proj-body">
+    <span class="proj-kicker">Ce site</span>
+    <h3><a href="https://github.com/arielbaz/arielbaz.github.io" target="_blank" rel="noopener">ARIBAZ : un site statique qui ne dépend de rien</a></h3>
+    <p>Le site que tu lis tient dans un générateur Node sans une seule dépendance : articles en Markdown, pages, RSS, sitemap et images de partage régénérés à chaque commit. Zéro cookie, zéro traqueur, zéro base de données.</p>
+    <ul class="proj-tags"><li>Node.js</li><li>Markdown</li><li>RSS</li><li>GitHub Pages</li></ul>
+    <div class="proj-foot">
+      <span class="proj-meta">Node.js · statique · GitHub Pages</span>
+      <span class="proj-actions"><a href="https://github.com/arielbaz/arielbaz.github.io" target="_blank" rel="noopener">Code source <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="/">Voir le site <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></span>
+    </div>
+  </div>
+</article>
+      </div>
+    </div>
+  </section>
+
   <section class="section" style="padding-top:0">
     <div class="wrap">
       <div class="cta-band reveal" style="background:linear-gradient(120deg,#0a1220,#131b33 55%,#1b1030)">
@@ -412,6 +471,7 @@
         <div class="footer-col">
           <h4>Explorer</h4>
           <a href="/">Toutes les actus</a>
+          <a href="/#projets">Projets</a>
           <a href="/invitation.html">Invitation</a>
           <a href="/services.html">Services</a>
           <a href="/services/filtres/">Aribaz Filter</a>
