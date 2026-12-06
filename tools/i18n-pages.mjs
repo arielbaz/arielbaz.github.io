@@ -145,6 +145,23 @@ ${ch.footer}
 </html>`;
 }
 
+/** Section « projets » (partagée avec la page française). */
+export function projectsSection(ctx, P, lang) {
+  const { icon, esc, filterApp, filterRepo } = ctx;
+  const url = {
+    atguard: { page: PATHS.filter[lang], app: `${filterApp}/`, repo: filterRepo },
+    plume: { article: '/articles/plume.html', repo: 'https://github.com/arielbaz/plume' },
+  };
+  return `<div class="section-head" style="margin-top:56px"><div><h2>${esc(P.h)}</h2><p>${esc(P.sub)}</p></div></div>
+      <div class="project-grid">
+        ${P.cards.map((c) => `<div class="project reveal">
+          <div class="project-top"><img class="project-logo${c.tile ? ' is-tile' : ''}" src="${c.logo}" alt="" width="64" height="64" loading="lazy"><div><h3>${esc(c.name)}</h3><span class="pf-new">${esc(c.badge)}</span></div></div>
+          <p>${esc(c.text)}</p>
+          <div class="project-links">${c.links.map(([k, t]) => `<a class="link-arrow" href="${url[c.id][k]}"${k === 'page' || k === 'article' ? '' : ' target="_blank" rel="noopener"'}>${esc(t)} ${icon('arrow', 'arr')}</a>`).join('')}</div>
+        </div>`).join('\n        ')}
+      </div>`;
+}
+
 /** Section « matériel du quotidien » (partagée avec la page française). */
 export function gearSection(ctx, G) {
   const { icon, esc } = ctx;
@@ -222,7 +239,7 @@ function homePage(ctx, lang) {
             <a class="btn btn-ghost" href="${filterApp}/">${esc(P.start)}</a>
           </div>
         </div>
-        <div class="pf-art" aria-hidden="true">${icon('eye')}</div>
+        <div class="pf-art pf-logo" aria-hidden="true"><img src="/assets/img/atguard.svg" alt="" width="220" height="220"></div>
       </div>
     </div>
   </section>
@@ -511,6 +528,8 @@ function aboutPage(ctx, lang) {
         ${A.values.map(([ic, h, p]) => `<div class="value reveal"><div class="ico">${icon(ic)}</div><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('\n        ')}
       </div>
 
+      ${projectsSection(ctx, A.projects, lang)}
+
       ${gearSection(ctx, A.gear)}
 
       <div class="hero-actions" style="justify-content:flex-start;margin-top:36px">
@@ -571,7 +590,7 @@ function contactPage(ctx, lang) {
 }
 
 /* ======================================================================= */
-/* Aribaz Filter                                                            */
+/* AtGuard Filter                                                            */
 /* ======================================================================= */
 function filterPage(ctx, lang) {
   const { SITE, icon, esc, PLATFORMS, filterApp, filterRepo } = ctx;
@@ -590,6 +609,7 @@ function filterPage(ctx, lang) {
   const card = ([ic, t, p]) => `<div class="value reveal"><span class="ico">${icon(ic)}</span><h3>${esc(t)}</h3><p>${esc(p)}</p></div>`;
   const inner = `  <section class="page-hero">
     <div class="wrap">
+      <img class="product-logo" src="/assets/img/atguard.svg" alt="" width="64" height="64">
       <span class="eyebrow"><span class="dot"></span>${esc(F.eyebrow)}</span>
       <h1 class="display" style="font-size:clamp(36px,6vw,64px);max-width:20ch">${esc(F.h1a)} <span class="gradient-text">${esc(F.h1b)}</span></h1>
       <p class="lede" style="margin-inline:0;max-width:56ch">${esc(F.lede)}</p>

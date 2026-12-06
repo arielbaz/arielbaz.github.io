@@ -20,7 +20,7 @@ export const I18N = {
       footer: {
         blurb: 'I dig through the internet and sometimes find things. Tools, settings and tips tested by hand — plus repair and digital services in Jerusalem.',
         explore: 'Explore', follow: 'Follow',
-        home: 'Home', services: 'Services', filter: 'Aribaz Filter', invitation: 'Wedding invitations', about: 'About', contact: 'Contact', rss: 'RSS feed',
+        home: 'Home', services: 'Services', filter: 'AtGuard Filter', invitation: 'Wedding invitations', about: 'About', contact: 'Contact', rss: 'RSS feed',
         channel: 'WhatsApp channel', direct: 'Direct WhatsApp', bottom: 'Written and tested by hand.', source: 'Source code',
       },
       cta: {
@@ -40,7 +40,7 @@ export const I18N = {
       logosLabel: 'Tools tested and put through their paces here',
       meta: ['Reply within 24 h', 'Free quote', 'Jerusalem & remote', '100 % passion'],
       product: {
-        pill: 'Flagship product', badge: 'Open beta', name: 'Aribaz Filter',
+        pill: 'Flagship product', badge: 'Open beta', name: 'AtGuard Filter',
         tag: 'A clean internet, all over the house.',
         text: 'It only lets authorized sites through. The filter runs on the device itself: your browsing goes through no server, neither ours nor a giant’s.',
         chips: ['Android', 'Windows', 'Chrome · Edge · Brave', 'iPhone, iPad and Mac coming'],
@@ -198,10 +198,10 @@ export const I18N = {
       },
     },
     filter: {
-      title: 'Aribaz Filter — the household internet filter — ARIBAZ',
-      desc: 'Aribaz Filter only lets authorized sites through: allowlist, enforced SafeSearch, on-device filtering, no browsing sent to any server. Android, Windows, iPhone, iPad, Mac and browsers.',
-      eyebrow: 'ARIBAZ Systems · Aribaz Filter', h1a: 'The right sites get through.', h1b: 'The rest, no.',
-      lede: 'Aribaz Filter only lets authorized sites through. The filter runs on the device itself: your browsing goes through no server, neither ours nor a giant’s. Android, Windows, iPhone, iPad, Mac, and the Chrome, Edge and Brave browsers.',
+      title: 'AtGuard Filter — the household internet filter — ARIBAZ',
+      desc: 'AtGuard Filter only lets authorized sites through: allowlist, enforced SafeSearch, on-device filtering, no browsing sent to any server. Android, Windows, iPhone, iPad, Mac and browsers.',
+      eyebrow: 'ARIBAZ Systems · AtGuard Filter', h1a: 'The right sites get through.', h1b: 'The rest, no.',
+      lede: 'AtGuard Filter only lets authorized sites through. The filter runs on the device itself: your browsing goes through no server, neither ours nor a giant’s. Android, Windows, iPhone, iPad, Mac, and the Chrome, Edge and Brave browsers.',
       start: 'Start — it’s free', how: 'How it works',
       meta: ['Free core, forever', 'Local filtering, no cloud', 'Open beta'],
       note: 'Android and Windows today; iPhone, iPad and Mac in preparation.', source: 'Source code on GitHub',
@@ -234,7 +234,7 @@ export const I18N = {
         ['lock', 'Personal', 'An adult and their trusted person: the code is held by a spouse, a friend, a Rav. Alone, you can’t remove it.'],
         ['layers', 'Institution', 'Schools, yeshivot, companies: one license per workstation and several administrators.'],
       ],
-      dontH: 'What Aribaz Filter will not do', dontSub: 'Better to say it right away.',
+      dontH: 'What AtGuard Filter will not do', dontSub: 'Better to say it right away.',
       dont: [
         ['Read your browsing.', 'The filter runs on the device: no request comes back to us.'],
         ['Sell you a VPN.', 'It’s not one more tunnel, it’s a filter that decides before the page opens.'],
@@ -243,7 +243,7 @@ export const I18N = {
       ],
       cta: { title: 'A healthier web, without turning the house into a prison.', text: 'Create your space in two minutes, install on one device, and see what it changes. A question before starting? Write to me, I’m the one who answers.', protect: 'Protect my home', ask: 'Ask a question', code: 'See the code' },
       back: 'Back to all services',
-      waText: 'Hello ARIBAZ, I would like some information about Aribaz Filter: ',
+      waText: 'Hello ARIBAZ, I would like some information about AtGuard Filter: ',
     },
     invitation: {
       title: 'Invitation — ARIBAZ Events',
@@ -343,6 +343,13 @@ export const I18N = {
         ['code', 'Understand the system', 'From low-level code to network architecture: if you don’t know how it works, you don’t know why it breaks.'],
         ['shield', 'Take back control', 'Open source, self-hosted, encrypted. Tools that really belong to you.'],
       ],
+      projects: {
+        h: 'My projects', sub: 'What I build and publish.',
+        cards: [
+          { id: 'atguard', logo: '/assets/img/atguard.svg', name: 'AtGuard Filter', badge: 'Open beta', text: 'A clean internet, all over the house: the filter only lets authorized sites through and runs on the device, without sending your browsing to a server.', links: [['page', 'Learn more'], ['app', 'Try it — it’s free'], ['repo', 'Source code']] },
+          { id: 'plume', logo: '/assets/img/logos/plume.png', tile: true, name: 'Plume', badge: 'Open source', text: 'Local transcription of a Gemara class into a clean Word document, in right-to-left Hebrew. The audio never leaves the computer.', links: [['article', 'Read the article'], ['repo', 'GitHub']] },
+        ],
+      },
       gear: {
         h: 'My gear, every day', sub: 'What I use daily, no frills.',
         cards: [
@@ -377,7 +384,7 @@ export const I18N = {
       footer: {
         blurb: 'אני מחטט באינטרנט ולפעמים מוצא דברים. כלים, הגדרות וטיפים שנבדקו ביד — וגם תיקונים ושירותים דיגיטליים בירושלים.',
         explore: 'לגלות', follow: 'לעקוב',
-        home: 'בית', services: 'שירותים', filter: 'Aribaz Filter', invitation: 'הזמנות לחתונה', about: 'אודות', contact: 'צור קשר', rss: 'פיד RSS',
+        home: 'בית', services: 'שירותים', filter: 'AtGuard Filter', invitation: 'הזמנות לחתונה', about: 'אודות', contact: 'צור קשר', rss: 'פיד RSS',
         channel: 'ערוץ הוואטסאפ', direct: 'וואטסאפ ישיר', bottom: 'נכתב ונבדק ביד.', source: 'קוד מקור',
       },
       cta: {
@@ -397,7 +404,7 @@ export const I18N = {
       logosLabel: 'כלים שנבדקו ועברו כאן בדיקה קפדנית',
       meta: ['מענה תוך 24 שעות', 'הצעת מחיר חינם', 'ירושלים ובמרחוק', '100% תשוקה'],
       product: {
-        pill: 'מוצר מוביל', badge: 'בטא פתוחה', name: 'Aribaz Filter',
+        pill: 'מוצר מוביל', badge: 'בטא פתוחה', name: 'AtGuard Filter',
         tag: 'אינטרנט נקי, בכל הבית.',
         text: 'הוא מאפשר מעבר רק לאתרים מאושרים. הסינון רץ על המכשיר עצמו: הגלישה שלכם לא עוברת באף שרת, לא שלנו ולא של ענק.',
         chips: ['Android', 'Windows', 'Chrome · Edge · Brave', 'iPhone, iPad ו-Mac בקרוב'],
@@ -555,10 +562,10 @@ export const I18N = {
       },
     },
     filter: {
-      title: 'Aribaz Filter — מסנן האינטרנט של הבית — ARIBAZ',
-      desc: 'Aribaz Filter מאפשר מעבר רק לאתרים מאושרים: רשימה לבנה, SafeSearch כפוי, סינון על המכשיר, אפס גלישה שנשלחת לשרת. Android, Windows, iPhone, iPad, Mac ודפדפנים.',
-      eyebrow: 'ARIBAZ Systems · Aribaz Filter', h1a: 'האתרים הנכונים עוברים.', h1b: 'השאר, לא.',
-      lede: 'Aribaz Filter מאפשר מעבר רק לאתרים מאושרים. הסינון רץ על המכשיר עצמו: הגלישה שלכם לא עוברת באף שרת, לא שלנו ולא של ענק. Android, Windows, iPhone, iPad, Mac, ודפדפני Chrome, Edge ו-Brave.',
+      title: 'AtGuard Filter — מסנן האינטרנט של הבית — ARIBAZ',
+      desc: 'AtGuard Filter מאפשר מעבר רק לאתרים מאושרים: רשימה לבנה, SafeSearch כפוי, סינון על המכשיר, אפס גלישה שנשלחת לשרת. Android, Windows, iPhone, iPad, Mac ודפדפנים.',
+      eyebrow: 'ARIBAZ Systems · AtGuard Filter', h1a: 'האתרים הנכונים עוברים.', h1b: 'השאר, לא.',
+      lede: 'AtGuard Filter מאפשר מעבר רק לאתרים מאושרים. הסינון רץ על המכשיר עצמו: הגלישה שלכם לא עוברת באף שרת, לא שלנו ולא של ענק. Android, Windows, iPhone, iPad, Mac, ודפדפני Chrome, Edge ו-Brave.',
       start: 'להתחלה — בחינם', how: 'איך זה עובד',
       meta: ['גרסת בסיס חינמית, לתמיד', 'סינון מקומי, בלי ענן', 'בטא פתוחה'],
       note: 'Android ו-Windows היום; iPhone, iPad ו-Mac בהכנה.', source: 'קוד המקור ב-GitHub',
@@ -591,7 +598,7 @@ export const I18N = {
         ['lock', 'אישי', 'מבוגר והאדם שהוא סומך עליו: הקוד מוחזק בידי בן/בת זוג, חבר, רב. לבד, אי אפשר להסיר אותו.'],
         ['layers', 'מוסד', 'בתי ספר, ישיבות, חברות: רישיון אחד לעמדה ומספר מנהלים.'],
       ],
-      dontH: 'מה Aribaz Filter לא יעשה', dontSub: 'עדיף לומר את זה מיד.',
+      dontH: 'מה AtGuard Filter לא יעשה', dontSub: 'עדיף לומר את זה מיד.',
       dont: [
         ['לקרוא את הגלישה שלכם.', 'המסנן רץ על המכשיר: שום בקשה לא חוזרת אלינו.'],
         ['למכור לכם VPN.', 'זה לא עוד מנהרה, זה מסנן שמחליט לפני שהדף נפתח.'],
@@ -600,7 +607,7 @@ export const I18N = {
       ],
       cta: { title: 'אינטרנט בריא יותר, בלי להפוך את הבית לכלא.', text: 'יוצרים מרחב בשתי דקות, מתקינים על מכשיר אחד, ורואים מה זה משנה. שאלה לפני שמתחילים? כתבו לי, אני זה שעונה.', protect: 'להגן על הבית שלי', ask: 'לשאול שאלה', code: 'לראות את הקוד' },
       back: 'חזרה לכל השירותים',
-      waText: 'שלום ARIBAZ, אשמח לפרטים על Aribaz Filter: ',
+      waText: 'שלום ARIBAZ, אשמח לפרטים על AtGuard Filter: ',
     },
     invitation: {
       title: 'הזמנות — ARIBAZ Events',
@@ -700,6 +707,13 @@ export const I18N = {
         ['code', 'להבין את המערכת', 'מקוד ברמה נמוכה ועד ארכיטקטורת רשת: אם לא יודעים איך זה עובד, לא יודעים למה זה נשבר.'],
         ['shield', 'להחזיר את השליטה', 'קוד פתוח, אחסון עצמי, הצפנה. כלים ששייכים לכם באמת.'],
       ],
+      projects: {
+        h: 'הפרויקטים שלי', sub: 'מה שאני בונה ומפרסם.',
+        cards: [
+          { id: 'atguard', logo: '/assets/img/atguard.svg', name: 'AtGuard Filter', badge: 'בטא פתוחה', text: 'אינטרנט נקי, בכל הבית: המסנן מאפשר מעבר רק לאתרים מאושרים ורץ על המכשיר, בלי לשלוח את הגלישה שלכם לשרת.', links: [['page', 'לפרטים נוספים'], ['app', 'לנסות — בחינם'], ['repo', 'קוד המקור']] },
+          { id: 'plume', logo: '/assets/img/logos/plume.png', tile: true, name: 'Plume', badge: 'קוד פתוח', text: 'תמלול מקומי של שיעור גמרא למסמך Word נקי, בעברית מימין לשמאל. ההקלטה לא עוזבת את המחשב.', links: [['article', 'לקריאת הכתבה (בצרפתית)'], ['repo', 'GitHub']] },
+        ],
+      },
       gear: {
         h: 'הציוד שלי, כל יום', sub: 'מה שאני משתמש בו מדי יום, בלי קישוטים.',
         cards: [
@@ -730,5 +744,14 @@ export const GEAR_FR = {
     { icon: 'chip', title: 'Station de travail', rows: [['Processeur', 'Intel Core i9-11900K'], ['Mémoire', '64 Go de RAM'], ['Stockage', '4 To de SSD'], ['Carte graphique', 'NVIDIA RTX 3090 Ti (24 Go de VRAM)']] },
     { icon: 'laptop', title: 'Ordinateur portable', rows: [['Modèle', 'MacBook Air M5'], ['Mémoire', '16 Go'], ['Stockage', '512 Go']] },
     { icon: 'layers', title: 'Serveur de stockage (NAS)', rows: [['Modèle', 'QNAP TS-673A'], ['Rôle', 'Stockage et sauvegardes']] },
+  ],
+};
+
+/** Projets (page À propos en français). */
+export const PROJECTS_FR = {
+  h: 'Mes projets', sub: 'Ce que je construis et publie.',
+  cards: [
+    { id: 'atguard', logo: '/assets/img/atguard.svg', name: 'AtGuard Filter', badge: 'Bêta ouverte', text: 'Un internet propre, partout dans la maison : le filtre ne laisse passer que les sites autorisés et tourne sur l\u2019appareil, sans envoyer ta navigation à un serveur.', links: [['page', 'Découvrir'], ['app', 'Essayer — c\u2019est gratuit'], ['repo', 'Code source']] },
+    { id: 'plume', logo: '/assets/img/logos/plume.png', tile: true, name: 'Plume', badge: 'Open source', text: 'Transcription locale d\u2019un cours de Guemara en document Word propre, en hébreu de droite à gauche. L\u2019audio ne quitte pas l\u2019ordinateur.', links: [['article', 'Lire l\u2019article'], ['repo', 'GitHub']] },
   ],
 };

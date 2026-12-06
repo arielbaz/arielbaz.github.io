@@ -13,8 +13,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import crypto from 'node:crypto';
 import { servicePage, servicePath } from './service-pages.mjs';
-import { i18nPages, i18nUrls, PATHS, servicePaths, langSwitchHtml, hreflangLinks, gearSection } from './i18n-pages.mjs';
-import { GEAR_FR } from './i18n-data.mjs';
+import { i18nPages, i18nUrls, PATHS, servicePaths, langSwitchHtml, hreflangLinks, gearSection, projectsSection } from './i18n-pages.mjs';
+import { GEAR_FR, PROJECTS_FR } from './i18n-data.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const POSTS_DIR = path.join(ROOT, 'content', 'posts');
@@ -573,7 +573,7 @@ function footer() {
           <a href="/#projets">Projets</a>
           <a href="/invitation.html">Invitation</a>
           <a href="/services.html">Services</a>
-          <a href="/services/filtres/">Aribaz Filter</a>
+          <a href="/services/filtres/">AtGuard Filter</a>
           <a href="/apropos.html">À propos</a>
           <a href="/contact.html">Contact</a>
           <a href="/feed.xml">Flux RSS</a>
@@ -765,7 +765,7 @@ function homePage() {
       <div class="pf reveal">
         <div class="pf-body">
           <div class="pf-badges"><span class="pill">Produit phare</span><span class="pf-new">Bêta ouverte</span></div>
-          <h2>Aribaz Filter</h2>
+          <h2>AtGuard Filter</h2>
           <p class="pf-tag">Un internet propre, partout dans la maison.</p>
           <p>Il ne laisse passer que les sites autorisés. Le filtre tourne sur l'appareil lui-même : ta navigation ne transite par aucun serveur, ni les nôtres ni ceux d'un géant.</p>
           <ul class="pf-chips"><li>Android</li><li>Windows</li><li>Chrome · Edge · Brave</li><li>iPhone, iPad et Mac en préparation</li></ul>
@@ -774,7 +774,7 @@ function homePage() {
             <a class="btn btn-ghost" href="${FILTER_APP}/fr">Commencer — c'est gratuit</a>
           </div>
         </div>
-        <div class="pf-art" aria-hidden="true">${icon('eye')}</div>
+        <div class="pf-art pf-logo" aria-hidden="true"><img src="/assets/img/atguard.svg" alt="" width="220" height="220"></div>
       </div>
     </div>
   </section>
@@ -1242,7 +1242,7 @@ const SERVICES = [
     desc: 'Réseau, vidéosurveillance, sauvegardes, filtrage : ce qui doit tourner sans toi, et sans dépendre d\u2019un géant.',
     items: [
       { icon: 'layers', title: 'DevOps & auto-hébergement', text: 'Proxmox, NAS, Docker, sauvegardes : une infrastructure qui tient debout et se répare toute seule.', bullets: ['Proxmox / OMV / Docker', 'Sauvegardes 3-2-1 vérifiées', 'Monitoring & alertes'] },
-      { icon: 'eye', title: 'Filtrage internet & contrôle parental', text: 'DNS, filtres d\u2019images, contrôle parental : un web plus sain, sans transformer la maison en prison.', bullets: ['DNS filtrants', 'Family Link & co.', 'Filtres navigateur'], href: '/services/filtres/', hrefLabel: 'Voir la page Aribaz Filter' },
+      { icon: 'eye', title: 'Filtrage internet & contrôle parental', text: 'DNS, filtres d\u2019images, contrôle parental : un web plus sain, sans transformer la maison en prison.', bullets: ['DNS filtrants', 'Family Link & co.', 'Filtres navigateur'], href: '/services/filtres/', hrefLabel: 'Voir la page AtGuard Filter' },
       { icon: 'wifi', title: 'Infrastructure réseau & Wi-Fi', text: 'Du câble, du 10 GbE, du PoE, et un Wi-Fi qui couvre vraiment la pièce du fond.', bullets: ['Câblage & baie', 'SFP+ / PoE', 'Wi-Fi maillé'] },
       { icon: 'camera', title: 'Installation de vidéosurveillance', text: 'Caméras IP, enregistreur et accès à distance sur ton téléphone : une installation propre, câblée et configurée.', bullets: ['Caméras IP & enregistreur', 'Câblage PoE propre', 'Accès à distance sur téléphone'] },
       { icon: 'shield', title: 'Conseil & audit', text: 'Avant d\u2019acheter, demande. Ça coûte moins cher que de se tromper.', bullets: ['Choix de matériel', 'Audit sécurité & sauvegardes', 'Détection d\u2019arnaques'] },
@@ -1382,7 +1382,7 @@ ${footer()}
 
 
 /* -------------------------------------------------------------------------- */
-/* Aribaz Filter — fiche service /services/filtres/                           */
+/* AtGuard Filter — fiche service /services/filtres/                           */
 /* -------------------------------------------------------------------------- */
 /* L'application vit encore sur son URL Vercel provisoire (docs/RENOMMAGE-ARIBAZ.md).
    Le jour où elle passe sur un domaine définitif, seule cette constante change. */
@@ -1424,9 +1424,9 @@ const FILTER_WHO = [
 ];
 
 function filtresPage() {
-  const title = `Aribaz Filter — le filtre Internet de la maison — ${SITE.name}`;
-  const desc = "Aribaz Filter ne laisse passer que les sites autorisés : liste blanche, SafeSearch imposé, filtrage sur l'appareil, aucune navigation envoyée à un serveur. Android, Windows, iPhone, iPad, Mac et navigateurs.";
-  const waFilter = `${SITE.waDirect}?text=${encodeURIComponent('Bonjour ARIBAZ, je voudrais des renseignements sur Aribaz Filter : ')}`;
+  const title = `AtGuard Filter — le filtre Internet de la maison — ${SITE.name}`;
+  const desc = "AtGuard Filter ne laisse passer que les sites autorisés : liste blanche, SafeSearch imposé, filtrage sur l'appareil, aucune navigation envoyée à un serveur. Android, Windows, iPhone, iPad, Mac et navigateurs.";
+  const waFilter = `${SITE.waDirect}?text=${encodeURIComponent('Bonjour ARIBAZ, je voudrais des renseignements sur AtGuard Filter : ')}`;
 
   const platformCards = FILTER_PLATFORMS.map((p) => {
     const plat = PLATFORMS[p.key];
@@ -1442,9 +1442,10 @@ function filtresPage() {
 <main id="contenu">
   <section class="page-hero">
     <div class="wrap">
-      <span class="eyebrow"><span class="dot"></span>ARIBAZ Systems · Aribaz Filter</span>
+      <img class="product-logo" src="/assets/img/atguard.svg" alt="" width="64" height="64">
+      <span class="eyebrow"><span class="dot"></span>ARIBAZ Systems · AtGuard Filter</span>
       <h1 class="display" style="font-size:clamp(36px,6vw,64px);max-width:20ch">Les bons sites passent. <span class="gradient-text">Le reste, non.</span></h1>
-      <p class="lede" style="margin-inline:0;max-width:56ch">Aribaz Filter ne laisse passer que les sites autorisés. Le filtre tourne sur l\u2019appareil lui-même : ta navigation ne transite par aucun serveur, ni les nôtres ni ceux d\u2019un géant. Android, Windows, iPhone, iPad, Mac, et les navigateurs Chrome, Edge et Brave.</p>
+      <p class="lede" style="margin-inline:0;max-width:56ch">AtGuard Filter ne laisse passer que les sites autorisés. Le filtre tourne sur l\u2019appareil lui-même : ta navigation ne transite par aucun serveur, ni les nôtres ni ceux d\u2019un géant. Android, Windows, iPhone, iPad, Mac, et les navigateurs Chrome, Edge et Brave.</p>
       <div class="hero-actions" style="justify-content:flex-start">
         <a class="btn btn-primary" href="${FILTER_APP}/fr">Commencer — c\u2019est gratuit ${icon('arrow')}</a>
         <a class="btn btn-ghost" href="#comment">${icon('layers')} Comment ça marche</a>
@@ -1506,7 +1507,7 @@ function filtresPage() {
 
   <section class="section">
     <div class="wrap wrap-narrow">
-      <div class="section-head"><div><h2>Ce qu\u2019Aribaz Filter ne fera pas</h2><p>Autant le dire tout de suite.</p></div></div>
+      <div class="section-head"><div><h2>Ce qu\u2019AtGuard Filter ne fera pas</h2><p>Autant le dire tout de suite.</p></div></div>
       <ul class="dont" style="padding:0">
         <li>${icon('check')}<span><b>Lire ta navigation.</b> Le filtre tourne sur l\u2019appareil : aucune requête ne remonte chez nous.</span></li>
         <li>${icon('check')}<span><b>Te vendre un VPN.</b> Ce n\u2019est pas un tunnel de plus, c\u2019est un filtre qui décide avant que la page s\u2019ouvre.</span></li>
@@ -1620,6 +1621,8 @@ function aboutPage() {
         <div class="value reveal"><div class="ico">${icon('code')}</div><h3>Comprendre le système</h3><p>Du code bas niveau à l'architecture réseau : si on ne sait pas comment ça marche, on ne sait pas pourquoi ça casse.</p></div>
         <div class="value reveal"><div class="ico">${icon('shield')}</div><h3>Reprendre le contrôle</h3><p>Open source, auto-hébergé, chiffré. Des outils qui t'appartiennent vraiment.</p></div>
       </div>
+
+      ${projectsSection({ icon, esc, filterApp: FILTER_APP, filterRepo: FILTER_REPO }, PROJECTS_FR, 'fr')}
 
       ${gearSection({ icon, esc }, GEAR_FR)}
 
