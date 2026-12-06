@@ -26,6 +26,7 @@ PUNCH = {
  "esim": "Une ligne,\nsans carte à découper.",
  "bitchat": "Sans réseau,\nsans compte.",
  "appels-wifi": "Appelle même\nsans réseau.",
+ "usb-wifi-network-manager": "Le réseau du Mac,\nen quelques flèches.",
 }
 
 PALETTE = {
@@ -43,6 +44,7 @@ CAT = {
  "owc-copy-that":"Mobile","family-link":"Filtrage","dns-cloudflare":"Filtrage","appels-wifi":"Mobile",
  "wizmage":"Filtrage","nsfw-filter":"Filtrage","have-i-been-pwned":"Sécurité","presse-papiers":"Productivité",
  "esim":"Mobile","bitchat":"Sécurité",
+ "usb-wifi-network-manager":"Productivité",
 }
 
 def font(size, bold=True):

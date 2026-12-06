@@ -46,5 +46,8 @@
   },
   "plume": {
     "full": false
+  },
+  "usb-wifi-network-manager": {
+    "full": true
   }
 }

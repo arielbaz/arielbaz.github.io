@@ -206,7 +206,7 @@ function platforms(post) {
 /* -------------------------------------------------------------------------- */
 /* Traductions                                                                */
 /* -------------------------------------------------------------------------- */
-const TRANSLATIONS = { bitchat: ['en', 'he'] };
+const TRANSLATIONS = { bitchat: ['en', 'he'], 'usb-wifi-network-manager': ['en', 'he'] };
 const LANG_META = {
   fr: { short: 'FR', dir: 'ltr', locale: 'fr_FR', label: 'Français' },
   en: { short: 'EN', dir: 'ltr', locale: 'en_US', label: 'English' },
