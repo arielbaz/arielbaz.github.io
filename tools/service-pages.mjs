@@ -2,7 +2,7 @@
  * Pages dédiées des services : /services/<slug>.html
  *
  * Chaque tuile de la page Services qui n'a pas déjà sa propre page (Invitation,
- * Aribaz Filter…) ouvre l'une de ces pages. Le module ne dépend que de ce que
+ * AtGuard Filter…) ouvre l'une de ces pages. Le module ne dépend que de ce que
  * le générateur lui passe (ctx), ce qui permet de le tester seul.
  */
 
