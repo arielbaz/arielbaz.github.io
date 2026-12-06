@@ -50,6 +50,19 @@ parfaitement lisible, il n'a juste pas sa carte personnalisée.
 Pour en générer une : ajoute l'accroche dans `tools/make-cards.py` (dictionnaire
 `PUNCH`) puis lance `python3 tools/make-cards.py`.
 
+## Projets GitHub
+
+La section « Ce que je construis » de l'accueil est générée depuis `PROJECTS`,
+au début de `tools/build.mjs`. Chaque entrée accepte `title`, `text`, `tags`,
+`meta`, `logo`, `href` et `links`. Une entrée avec `featured: true` passe en
+grand format ; les autres s'affichent côte à côte.
+
+Les visuels vont dans `assets/img/projects/` : une icône carrée (256×256) ou,
+pour un logo horizontal, `wideLogo: true` avec l'image correspondante.
+
+Pour ajouter un projet : duplique une entrée, change le texte, le logo et les
+liens, puis relance `node tools/build.mjs`.
+
 ## Structure
 
 ```
