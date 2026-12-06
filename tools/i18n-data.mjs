@@ -343,13 +343,6 @@ export const I18N = {
         ['code', 'Understand the system', 'From low-level code to network architecture: if you don’t know how it works, you don’t know why it breaks.'],
         ['shield', 'Take back control', 'Open source, self-hosted, encrypted. Tools that really belong to you.'],
       ],
-      projects: {
-        h: 'My projects', sub: 'What I build and publish.',
-        cards: [
-          { id: 'atguard', logo: '/assets/img/atguard.svg', name: 'AtGuard Filter', badge: 'Open beta', text: 'A clean internet, all over the house: the filter only lets authorized sites through and runs on the device, without sending your browsing to a server.', links: [['page', 'Learn more'], ['app', 'Try it — it’s free'], ['repo', 'Source code']] },
-          { id: 'plume', logo: '/assets/img/logos/plume.png', tile: true, name: 'Plume', badge: 'Open source', text: 'Local transcription of a Gemara class into a clean Word document, in right-to-left Hebrew. The audio never leaves the computer.', links: [['article', 'Read the article'], ['repo', 'GitHub']] },
-        ],
-      },
       gear: {
         h: 'My gear, every day', sub: 'What I use daily, no frills.',
         cards: [
@@ -707,13 +700,6 @@ export const I18N = {
         ['code', 'להבין את המערכת', 'מקוד ברמה נמוכה ועד ארכיטקטורת רשת: אם לא יודעים איך זה עובד, לא יודעים למה זה נשבר.'],
         ['shield', 'להחזיר את השליטה', 'קוד פתוח, אחסון עצמי, הצפנה. כלים ששייכים לכם באמת.'],
       ],
-      projects: {
-        h: 'הפרויקטים שלי', sub: 'מה שאני בונה ומפרסם.',
-        cards: [
-          { id: 'atguard', logo: '/assets/img/atguard.svg', name: 'AtGuard Filter', badge: 'בטא פתוחה', text: 'אינטרנט נקי, בכל הבית: המסנן מאפשר מעבר רק לאתרים מאושרים ורץ על המכשיר, בלי לשלוח את הגלישה שלכם לשרת.', links: [['page', 'לפרטים נוספים'], ['app', 'לנסות — בחינם'], ['repo', 'קוד המקור']] },
-          { id: 'plume', logo: '/assets/img/logos/plume.png', tile: true, name: 'Plume', badge: 'קוד פתוח', text: 'תמלול מקומי של שיעור גמרא למסמך Word נקי, בעברית מימין לשמאל. ההקלטה לא עוזבת את המחשב.', links: [['article', 'לקריאת הכתבה (בצרפתית)'], ['repo', 'GitHub']] },
-        ],
-      },
       gear: {
         h: 'הציוד שלי, כל יום', sub: 'מה שאני משתמש בו מדי יום, בלי קישוטים.',
         cards: [
@@ -744,14 +730,5 @@ export const GEAR_FR = {
     { icon: 'chip', title: 'Station de travail', rows: [['Processeur', 'Intel Core i9-11900K'], ['Mémoire', '64 Go de RAM'], ['Stockage', '4 To de SSD'], ['Carte graphique', 'NVIDIA RTX 3090 Ti (24 Go de VRAM)']] },
     { icon: 'laptop', title: 'Ordinateur portable', rows: [['Modèle', 'MacBook Air M5'], ['Mémoire', '16 Go'], ['Stockage', '512 Go']] },
     { icon: 'layers', title: 'Serveur de stockage (NAS)', rows: [['Modèle', 'QNAP TS-673A'], ['Rôle', 'Stockage et sauvegardes']] },
-  ],
-};
-
-/** Projets (page À propos en français). */
-export const PROJECTS_FR = {
-  h: 'Mes projets', sub: 'Ce que je construis et publie.',
-  cards: [
-    { id: 'atguard', logo: '/assets/img/atguard.svg', name: 'AtGuard Filter', badge: 'Bêta ouverte', text: 'Un internet propre, partout dans la maison : le filtre ne laisse passer que les sites autorisés et tourne sur l\u2019appareil, sans envoyer ta navigation à un serveur.', links: [['page', 'Découvrir'], ['app', 'Essayer — c\u2019est gratuit'], ['repo', 'Code source']] },
-    { id: 'plume', logo: '/assets/img/logos/plume.png', tile: true, name: 'Plume', badge: 'Open source', text: 'Transcription locale d\u2019un cours de Guemara en document Word propre, en hébreu de droite à gauche. L\u2019audio ne quitte pas l\u2019ordinateur.', links: [['article', 'Lire l\u2019article'], ['repo', 'GitHub']] },
   ],
 };

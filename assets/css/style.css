@@ -1986,23 +1986,10 @@ a.eyebrow:hover .eyebrow-arrow { transform: translate(2px, -2px); opacity: 1; }
 }
 .pf-art::after { animation-delay: 1.8s; }
 
-/* Logo AtGuard Filter : bloc produit, page produit, section projets */
+/* Logo AtGuard Filter : bloc produit et page produit */
 .pf-logo { background: none; box-shadow: none; }
 .pf-logo img { display: block; width: 100%; height: 100%; border-radius: 30%; box-shadow: 0 30px 60px -24px rgba(194, 106, 0, 0.55); }
 .product-logo { display: block; width: 64px; height: 64px; border-radius: 18px; margin-bottom: 18px; box-shadow: 0 14px 30px -16px rgba(194, 106, 0, 0.6); }
-.project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
-.project {
-  display: flex; flex-direction: column; padding: 26px; border: 1px solid var(--line); border-radius: 24px;
-  background: var(--bg-elevated); box-shadow: var(--shadow-sm);
-  transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease), border-color 0.35s;
-}
-.project:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-color: var(--line-strong); }
-.project-top { display: flex; gap: 16px; align-items: center; margin-bottom: 14px; }
-.project-logo { width: 64px; height: 64px; flex: none; border-radius: 18px; box-shadow: 0 12px 26px -14px rgba(0, 0, 0, 0.4); }
-.project-logo.is-tile { background: #fff; padding: 11px; object-fit: contain; box-shadow: 0 12px 26px -14px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(0, 0, 0, 0.05); }
-.project h3 { margin: 0 0 6px; font-size: 20px; letter-spacing: -0.02em; }
-.project p { margin: 0 0 16px; font-size: 14.5px; line-height: 1.55; color: var(--ink-soft); }
-.project-links { display: flex; gap: 18px; flex-wrap: wrap; margin-top: auto; }
 
 /* Matériel du quotidien (page À propos) */
 .gear-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
@@ -2090,6 +2077,7 @@ a.eyebrow:hover .eyebrow-arrow { transform: translate(2px, -2px); opacity: 1; }
 .proj-art-netgear { background: linear-gradient(145deg, #2f9bff, #0a6be0 48%, #003a9e); }
 .proj-art-plume { background: linear-gradient(145deg, #f3b183, #d97a4e 52%, #a94f2c); }
 .proj-art-aribaz { background: linear-gradient(145deg, #ff9a3d, #e0472f 42%, #9c1e63 76%, #5e2ca5); }
+.proj-art-atguard { background: linear-gradient(145deg, #4a3a8a, #2a1c57 50%, #140d2e); }
 
 .proj-tile {
   position: relative; z-index: 1; display: grid; place-items: center;
@@ -2098,6 +2086,8 @@ a.eyebrow:hover .eyebrow-arrow { transform: translate(2px, -2px); opacity: 1; }
   box-shadow: 0 18px 38px -18px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(0, 0, 0, 0.05) inset;
 }
 .proj-tile img { width: 100%; height: 100%; object-fit: contain; }
+.proj-tile.bare { padding: 0; background: none; box-shadow: 0 18px 38px -18px rgba(0, 0, 0, 0.6); }
+.proj-tile.bare img { border-radius: 22%; }
 .proj-tile.wide {
   width: min(74%, 232px); aspect-ratio: 3.23; padding: 12px 18px; border-radius: 16px;
 }

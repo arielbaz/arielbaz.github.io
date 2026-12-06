@@ -145,23 +145,6 @@ ${ch.footer}
 </html>`;
 }
 
-/** Section « projets » (partagée avec la page française). */
-export function projectsSection(ctx, P, lang) {
-  const { icon, esc, filterApp, filterRepo } = ctx;
-  const url = {
-    atguard: { page: PATHS.filter[lang], app: `${filterApp}/`, repo: filterRepo },
-    plume: { article: '/articles/plume.html', repo: 'https://github.com/arielbaz/plume' },
-  };
-  return `<div class="section-head" style="margin-top:56px"><div><h2>${esc(P.h)}</h2><p>${esc(P.sub)}</p></div></div>
-      <div class="project-grid">
-        ${P.cards.map((c) => `<div class="project reveal">
-          <div class="project-top"><img class="project-logo${c.tile ? ' is-tile' : ''}" src="${c.logo}" alt="" width="64" height="64" loading="lazy"><div><h3>${esc(c.name)}</h3><span class="pf-new">${esc(c.badge)}</span></div></div>
-          <p>${esc(c.text)}</p>
-          <div class="project-links">${c.links.map(([k, t]) => `<a class="link-arrow" href="${url[c.id][k]}"${k === 'page' || k === 'article' ? '' : ' target="_blank" rel="noopener"'}>${esc(t)} ${icon('arrow', 'arr')}</a>`).join('')}</div>
-        </div>`).join('\n        ')}
-      </div>`;
-}
-
 /** Section « matériel du quotidien » (partagée avec la page française). */
 export function gearSection(ctx, G) {
   const { icon, esc } = ctx;
@@ -527,8 +510,6 @@ function aboutPage(ctx, lang) {
       <div class="value-grid" style="margin-top:56px">
         ${A.values.map(([ic, h, p]) => `<div class="value reveal"><div class="ico">${icon(ic)}</div><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('\n        ')}
       </div>
-
-      ${projectsSection(ctx, A.projects, lang)}
 
       ${gearSection(ctx, A.gear)}
 

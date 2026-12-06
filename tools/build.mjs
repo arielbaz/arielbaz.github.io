@@ -13,8 +13,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import crypto from 'node:crypto';
 import { servicePage, servicePath } from './service-pages.mjs';
-import { i18nPages, i18nUrls, PATHS, servicePaths, langSwitchHtml, hreflangLinks, gearSection, projectsSection } from './i18n-pages.mjs';
-import { GEAR_FR, PROJECTS_FR } from './i18n-data.mjs';
+import { i18nPages, i18nUrls, PATHS, servicePaths, langSwitchHtml, hreflangLinks, gearSection } from './i18n-pages.mjs';
+import { GEAR_FR } from './i18n-data.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const POSTS_DIR = path.join(ROOT, 'content', 'posts');
@@ -69,6 +69,23 @@ const PROJECTS = [
     links: [
       { label: 'Code source', href: 'https://github.com/arielbaz/netgear-a6210-macos-ap' },
       { label: 'Télécharger le .pkg', href: 'https://github.com/arielbaz/netgear-a6210-macos-ap/releases' },
+    ],
+  },
+  {
+    art: 'atguard',
+    badge: 'Bêta ouverte',
+    kicker: 'Android · Windows · Chrome · Edge · Brave',
+    title: 'AtGuard Filter : un internet propre, sur l’appareil',
+    text: 'Un filtre à liste blanche : seuls les sites autorisés passent, SafeSearch est imposé, et la navigation ne part jamais vers un serveur. Sept niveaux, une console pour les parents, une équipe qui répond quand un site utile est bloqué.',
+    tags: ['Liste blanche', 'Filtrage local', 'SafeSearch imposé', 'Socle gratuit'],
+    meta: 'Bêta ouverte · socle gratuit',
+    logo: 'atguard.svg',
+    bare: true,
+    href: '/services/filtres/',
+    links: [
+      { label: 'Découvrir', href: '/services/filtres/', internal: true },
+      { label: 'Essayer — c’est gratuit', href: 'https://atguard.aribaz.com/fr' },
+      { label: 'Code source', href: 'https://github.com/arielbaz/Geder' },
     ],
   },
   {
@@ -644,11 +661,11 @@ function projectCard(p) {
     : '';
   return `<article class="proj${p.featured ? ' proj-featured' : ''} reveal">
   <div class="proj-art proj-art-${p.art}">
-${badge}    <span class="proj-tile${p.wideLogo ? ' wide' : ''}"><img src="/assets/img/${p.logo}" ${dims} alt="" loading="lazy"></span>
+${badge}    <span class="proj-tile${p.wideLogo ? ' wide' : ''}${p.bare ? ' bare' : ''}"><img src="/assets/img/${p.logo}" ${dims} alt="" loading="lazy"></span>
   </div>
   <div class="proj-body">
     <span class="proj-kicker">${p.kicker}</span>
-    <h3><a href="${p.href}" target="_blank" rel="noopener">${p.title}</a></h3>
+    <h3><a href="${p.href}"${p.href.startsWith('/') ? '' : ' target="_blank" rel="noopener"'}>${p.title}</a></h3>
     <p>${p.text}</p>
 ${note}    <ul class="proj-tags">${p.tags.map((t) => `<li>${t}</li>`).join('')}</ul>
     <div class="proj-foot">
@@ -1621,8 +1638,6 @@ function aboutPage() {
         <div class="value reveal"><div class="ico">${icon('code')}</div><h3>Comprendre le système</h3><p>Du code bas niveau à l'architecture réseau : si on ne sait pas comment ça marche, on ne sait pas pourquoi ça casse.</p></div>
         <div class="value reveal"><div class="ico">${icon('shield')}</div><h3>Reprendre le contrôle</h3><p>Open source, auto-hébergé, chiffré. Des outils qui t'appartiennent vraiment.</p></div>
       </div>
-
-      ${projectsSection({ icon, esc, filterApp: FILTER_APP, filterRepo: FILTER_REPO }, PROJECTS_FR, 'fr')}
 
       ${gearSection({ icon, esc }, GEAR_FR)}
 
