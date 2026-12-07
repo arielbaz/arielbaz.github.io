@@ -109,7 +109,7 @@ const PROJECTS = [
     text: 'Le site que tu lis tient dans un générateur Node sans une seule dépendance : articles en Markdown, pages, RSS, sitemap et images de partage régénérés à chaque commit. Zéro cookie, zéro traqueur, zéro base de données.',
     tags: ['Node.js', 'Markdown', 'RSS', 'GitHub Pages'],
     meta: 'Node.js · statique · GitHub Pages',
-    logo: 'logo.png',
+    logo: 'logo.svg',
     wideLogo: true,
     href: 'https://github.com/arielbaz/arielbaz.github.io',
     links: [
@@ -651,7 +651,7 @@ function ctaBand() {
 }
 
 function projectCard(p) {
-  const dims = p.wideLogo ? 'width="317" height="98"' : 'width="256" height="256"';
+  const dims = p.wideLogo ? 'width="305" height="78"' : 'width="256" height="256"';
   const links = p.links
     .map((l) => `<a href="${l.href}"${l.internal ? '' : ' target="_blank" rel="noopener"'}>${l.label} ${icon('arrow-up-right')}</a>`)
     .join('');
