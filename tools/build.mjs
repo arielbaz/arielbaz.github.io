@@ -55,24 +55,8 @@ const CATEGORIES = [
 /* Projets open source — le premier est mis en avant sur l’accueil. */
 const PROJECTS = [
   {
-    art: 'netgear',
-    featured: true,
-    badge: 'Nouveau',
-    kicker: 'macOS · Point d’accès Wi-Fi',
-    title: 'Utilise ta clé Wi‑Fi sur Mac en point d’accès ou en répéteur Wi\u2011Fi',
-    text: 'Branche une clé Wi-Fi USB à puce MediaTek MT7612U sur ton Mac : elle sert de point d’accès ou de répéteur Wi-Fi et partage la connexion du Mac, avec WPA2, DHCP et NAT. Tout tourne en espace utilisateur : aucune extension noyau, le SIP reste activé. Une app de barre des menus règle le nom, le mot de passe et le partage, jusqu’à 127 appareils.',
-    note: 'Encore expérimental : le 2,4 GHz est testé, le 5 GHz pas encore validé. Le paquet n’est pas signé : clic droit → Ouvrir au premier lancement.',
-    tags: ['macOS Apple silicon', 'MediaTek MT7612U', 'Sans kext', 'GPL-3.0'],
-    meta: 'C · GPL-3.0 · 127 clients',
-    logo: 'projects/netgear-a6210.png',
-    href: 'https://github.com/arielbaz/netgear-a6210-macos-ap',
-    links: [
-      { label: 'Code source', href: 'https://github.com/arielbaz/netgear-a6210-macos-ap' },
-      { label: 'Télécharger le .pkg', href: 'https://github.com/arielbaz/netgear-a6210-macos-ap/releases' },
-    ],
-  },
-  {
     art: 'atguard',
+    featured: true,
     badge: 'Bêta ouverte',
     kicker: 'Android · Windows · Chrome · Edge · Brave',
     title: 'AtGuard Filter : un internet propre, sur l’appareil',
@@ -86,6 +70,22 @@ const PROJECTS = [
       { label: 'Découvrir', href: '/services/filtres/', internal: true },
       { label: 'Essayer — c’est gratuit', href: 'https://atguard.aribaz.com/fr' },
       { label: 'Code source', href: 'https://github.com/arielbaz/Geder' },
+    ],
+  },
+  {
+    art: 'netgear',
+    badge: 'Nouveau',
+    kicker: 'macOS · Point d’accès Wi-Fi',
+    title: 'Utilise ta clé Wi‑Fi sur Mac en point d’accès ou en répéteur Wi\u2011Fi',
+    text: 'Branche une clé Wi-Fi USB à puce MediaTek MT7612U sur ton Mac : elle sert de point d’accès ou de répéteur Wi-Fi et partage la connexion du Mac, avec WPA2, DHCP et NAT. Tout tourne en espace utilisateur : aucune extension noyau, le SIP reste activé. Une app de barre des menus règle le nom, le mot de passe et le partage, jusqu’à 127 appareils.',
+    note: 'Encore expérimental : le 2,4 GHz est testé, le 5 GHz pas encore validé. Le paquet n’est pas signé : clic droit → Ouvrir au premier lancement.',
+    tags: ['macOS Apple silicon', 'MediaTek MT7612U', 'Sans kext', 'GPL-3.0'],
+    meta: 'C · GPL-3.0 · 127 clients',
+    logo: 'projects/netgear-a6210.png',
+    href: 'https://github.com/arielbaz/netgear-a6210-macos-ap',
+    links: [
+      { label: 'Code source', href: 'https://github.com/arielbaz/netgear-a6210-macos-ap' },
+      { label: 'Télécharger le .pkg', href: 'https://github.com/arielbaz/netgear-a6210-macos-ap/releases' },
     ],
   },
   {
