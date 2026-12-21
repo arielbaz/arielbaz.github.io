@@ -2078,6 +2078,8 @@ a.eyebrow:hover .eyebrow-arrow { transform: translate(2px, -2px); opacity: 1; }
 .proj-art-plume { background: linear-gradient(145deg, #f3b183, #d97a4e 52%, #a94f2c); }
 .proj-art-aribaz { background: linear-gradient(145deg, #ff9a3d, #e0472f 42%, #9c1e63 76%, #5e2ca5); }
 .proj-art-atguard { background: linear-gradient(145deg, #4a3a8a, #2a1c57 50%, #140d2e); }
+.proj-art-nohehout { background: linear-gradient(145deg, #3fd39a, #14946a 50%, #0a5c43); }
+.proj-art-tehilim { background: linear-gradient(145deg, #e8c872, #13224a 55%, #0a1330); }
 
 .proj-tile {
   position: relative; z-index: 1; display: grid; place-items: center;

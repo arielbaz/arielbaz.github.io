@@ -69,7 +69,36 @@ const PROJECTS = [
     links: [
       { label: 'Découvrir', href: '/services/filtres/', internal: true },
       { label: 'Essayer — c’est gratuit', href: 'https://atguard.aribaz.com/fr' },
-      { label: 'Code source', href: 'https://github.com/arielbaz/Geder' },
+          ],
+  },
+  {
+    art: 'tehilim',
+    badge: 'Nouveau',
+    kicker: 'Web · s’installe sur le téléphone',
+    title: 'Tehilims partagé : finir le livre ensemble',
+    text: 'On crée un livre de Tehilim pour une refoua chelema ou une occasion, on partage un lien, et chacun prend les psaumes qui restent. Le partage se répartit tout seul, chaque jour a son lien, et une page d’administration suit l’avancée. Texte hébreu complet, en clair ou en sombre.',
+    tags: ['Tehilim', 'Partage par lien', 'Cloudflare Workers', 'Hébreu'],
+    meta: 'Web · Cloudflare Workers',
+    logo: 'projects/tehilim.png',
+    href: 'https://tehilim.aribaz.com',
+    links: [
+      { label: 'Ouvrir', href: 'https://tehilim.aribaz.com' },
+    ],
+  },
+  {
+    art: 'nohehout',
+    badge: 'Nouveau',
+    kicker: 'Android · Web',
+    title: 'Nohehout : le pointage du Collel',
+    text: 'Un bouton à l’arrivée, un au départ, pour les deux sedarim. L’appli fait le total des minutes de retard du mois (dimanche → jeudi), rappelle chaque matin et peut tout reporter dans Google Agenda. En français et en hébreu, sans compte ni serveur : les données restent dans le téléphone.',
+    tags: ['Kotlin', 'PWA', 'Hors ligne', 'Français · עברית'],
+    meta: 'Android · Web · données locales',
+    logo: 'projects/nohehout.png',
+    href: 'https://nohehout.aribaz.com',
+    links: [
+      { label: 'Ouvrir la version web', href: 'https://nohehout.aribaz.com' },
+      { label: 'Télécharger l’APK', href: 'https://github.com/arielbaz/nohehout/releases/latest' },
+      { label: 'Code source', href: 'https://github.com/arielbaz/nohehout' },
     ],
   },
   {
@@ -82,10 +111,10 @@ const PROJECTS = [
     tags: ['macOS Apple silicon', 'MediaTek MT7612U', 'Sans kext', 'GPL-3.0'],
     meta: 'C · GPL-3.0 · 127 clients',
     logo: 'projects/netgear-a6210.png',
-    href: 'https://github.com/arielbaz/netgear-a6210-macos-ap',
+    href: 'https://github.com/arielbaz/usb-wifi-network-manager',
     links: [
-      { label: 'Code source', href: 'https://github.com/arielbaz/netgear-a6210-macos-ap' },
-      { label: 'Télécharger le .pkg', href: 'https://github.com/arielbaz/netgear-a6210-macos-ap/releases' },
+      { label: 'Code source', href: 'https://github.com/arielbaz/usb-wifi-network-manager' },
+      { label: 'Télécharger le .pkg', href: 'https://github.com/arielbaz/usb-wifi-network-manager/releases' },
     ],
   },
   {
